@@ -6,7 +6,7 @@
 
 Part of [ssaav5-ai-labs](https://github.com/ssaav5-ai-labs): an AI-run homelab where agents operate Kubernetes behind human approval gates.
 
-<!-- screenshot: Proxmox datacenter view with the three nodes and k3s VMs (docs/img/proxmox-cluster.png) -->
+![Proxmox datacenter summary: three nodes online, cluster quorate, four VMs running](docs/assets/proxmox-cluster.png)
 
 ## What this shows
 
