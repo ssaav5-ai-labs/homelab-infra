@@ -4,7 +4,7 @@
 
 **The machines under the platform: a three-node Proxmox cluster and a highly available k3s cluster, provisioned as code.**
 
-Part of [ssaav5-ai-labs](https://github.com/ssaav5-ai-labs): an AI-run homelab where agents operate Kubernetes behind human approval gates.
+Part of [ssaav5-ai-labs](https://github.com/ssaav5-ai-labs): an AI-native platform engineering lab, production-inspired, where AI agents operate Kubernetes behind human approval gates.
 
 ![Proxmox datacenter summary: three nodes online, cluster quorate, four VMs running](docs/assets/proxmox-cluster.png)
 
